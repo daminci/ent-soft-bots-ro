@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Ent Soft Bots — Enterprise Software Robots. Autonomous AI agents that replace repetitive enterprise workflows with intelligent software robots." />
+  <meta name="description" content="Ent Soft Bots builds low-code, AI-assisted manufacturing workflows with human-in-the-loop review, Azure OpenAI, and Cosmos DB." />
   <title>Ent Soft Bots</title>
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🤖</text></svg>" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -297,45 +297,53 @@
       line-height: 1.6;
     }
 
-    /* ── Team ──────────────────────────────────────────────── */
+    /* ── Founder ───────────────────────────────────────────── */
     #team {
       border-bottom: 1px solid var(--border);
     }
 
-    .team-intro {
+    .founder-intro {
       font-size: clamp(0.95rem, 2vw, 1.05rem);
       color: var(--muted);
       max-width: 560px;
       margin-bottom: 3rem;
     }
 
-    .team-grid {
+    .founder-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-      gap: 0;
+      grid-template-columns: minmax(220px, 0.75fr) 1.5fr;
+      gap: clamp(2rem, 5vw, 5rem);
       border: 1px solid var(--border);
+      padding: clamp(1.5rem, 4vw, 2.5rem);
     }
 
-    .team-member {
-      padding: 1.5rem 1.75rem;
-      border-right: 1px solid var(--border);
-      border-bottom: 1px solid var(--border);
-      transition: background 0.15s ease;
+    @media (max-width: 700px) {
+      .founder-grid { grid-template-columns: 1fr; }
     }
 
-    .team-member:hover { background: var(--bg-2); }
-
-    .team-name {
+    .founder-name {
       font-family: var(--mono);
-      font-size: 0.85rem;
+      font-size: clamp(1.1rem, 2.5vw, 1.4rem);
       font-weight: 600;
       color: var(--text);
       margin-bottom: 0.3rem;
     }
 
-    .team-title {
-      font-size: 0.775rem;
+    .founder-title {
+      font-size: 0.875rem;
       color: var(--muted);
+      margin-bottom: 1.25rem;
+    }
+
+    .founder-link {
+      font-family: var(--mono);
+      font-size: 0.75rem;
+      color: var(--accent);
+    }
+
+    .founder-bio p {
+      color: var(--muted);
+      margin-bottom: 1rem;
     }
 
     /* ── Footer ────────────────────────────────────────────── */
@@ -393,7 +401,7 @@
       <a href="#" class="nav-logo">Ent Soft <span>Bots</span></a>
       <ul class="nav-links">
         <li><a href="mailto:contact@entsoftbots.ai">contact@entsoftbots.ai</a></li>
-        <li><a href="#">Careers</a></li>
+        <li><a href="#team">Founder</a></li>
       </ul>
     </div>
   </nav>
@@ -407,9 +415,9 @@
         <em>Automated.</em>
       </h1>
       <p class="hero-sub">
-        Ent Soft Bots builds autonomous AI agents that think,
-        plan, and act — replacing repetitive enterprise workflows
-        with intelligent software robots.
+        Ent Soft Bots builds low-code, AI-assisted workflow software for
+        manufacturing operations — combining enterprise context, Azure,
+        and human-in-the-loop review.
       </p>
       <div class="hero-cta">
         <a href="mailto:contact@entsoftbots.ai" class="btn btn-primary">Get in touch</a>
@@ -425,28 +433,28 @@
       <div class="mission-grid">
         <div class="mission-text">
           <p>
-            We believe the next wave of enterprise productivity comes not from
-            better dashboards or faster SaaS tools, but from software that can
-            reason about your business and act on its own.
+            We build software for manufacturing teams who need to modernize
+            complex operational workflows without replacing their MES, MOM,
+            or shop-floor systems.
           </p>
           <p>
-            Ent Soft Bots is building a new class of AI agents — purpose-built
-            for enterprise environments — that understand context, navigate
-            complex systems, and execute multi-step workflows without human
-            supervision.
+            Ent Soft Bots creates low-code workflows that use AI to generate,
+            validate, and operate multi-step processes. Production actions
+            remain governed by human-in-the-loop review, role-based approvals,
+            and your existing controls.
           </p>
           <p>
-            Our robots operate inside the security boundaries your organization
-            already trusts, integrating natively with the tools your teams use
-            every day.
+            Our architecture uses Azure OpenAI and Cosmos DB for governed AI
+            workflows that integrate with enterprise data and manufacturing
+            systems.
           </p>
         </div>
         <div>
           <ul class="capability-list">
-            <li>Understand enterprise processes end-to-end</li>
-            <li>Reason and plan autonomously across systems</li>
-            <li>Execute across APIs, databases, and SaaS tools</li>
-            <li>Learn and improve from every interaction</li>
+            <li>Model manufacturing and MOM workflows visually</li>
+            <li>Generate workflow logic with AI assistance</li>
+            <li>Require approval before production execution</li>
+            <li>Integrate with .NET systems and Azure services</li>
           </ul>
         </div>
       </div>
@@ -463,57 +471,56 @@
       <div class="products-grid">
 
         <div class="product-card">
-          <div class="product-card-tag">Automation</div>
-          <div class="product-card-title">Process Automation</div>
+          <div class="product-card-tag">Manufacturing</div>
+          <div class="product-card-title">Low-Code Workflows</div>
           <p class="product-card-desc">
-            End-to-end workflow automation across departments — from
-            procurement approvals to onboarding sequences, without touching
-            legacy code.
+            Build and maintain manufacturing workflows without rewriting
+            MES or MOM integrations. Keep operators and engineers in control.
           </p>
         </div>
 
         <div class="product-card">
-          <div class="product-card-tag">Intelligence</div>
-          <div class="product-card-title">Document Intelligence</div>
+          <div class="product-card-tag">AI assistance</div>
+          <div class="product-card-title">Workflow Generation</div>
           <p class="product-card-desc">
-            Extract, classify, and act on unstructured documents at scale.
-            Contracts, invoices, reports — understood and processed automatically.
+            Use Azure OpenAI to draft workflow logic from process descriptions,
+            engineering rules, and structured manufacturing data.
           </p>
         </div>
 
         <div class="product-card">
-          <div class="product-card-tag">Integration</div>
-          <div class="product-card-title">Enterprise Integrations</div>
+          <div class="product-card-tag">Platform</div>
+          <div class="product-card-title">Azure &amp; .NET</div>
           <p class="product-card-desc">
-            Connect and orchestrate your SaaS stack. Our agents speak the
-            language of Salesforce, SAP, Workday, ServiceNow, and hundreds more.
+            Integrate governed workflows with .NET services, Azure infrastructure,
+            and operational systems through structured APIs.
           </p>
         </div>
 
         <div class="product-card">
-          <div class="product-card-tag">Compliance</div>
-          <div class="product-card-title">Audit &amp; Compliance</div>
+          <div class="product-card-tag">Data</div>
+          <div class="product-card-title">Cosmos DB State</div>
           <p class="product-card-desc">
-            Automated audit trails, policy enforcement, and compliance reporting
-            — always on, always accurate, ready for any regulator.
+            Persist workflow state and operational context in Cosmos DB with
+            auditable execution history and controlled access.
           </p>
         </div>
 
         <div class="product-card">
-          <div class="product-card-tag">Workforce</div>
-          <div class="product-card-title">AI Workforce</div>
+          <div class="product-card-tag">Safety</div>
+          <div class="product-card-title">Human-in-the-Loop</div>
           <p class="product-card-desc">
-            Deploy coordinated teams of software robots that collaborate on
-            complex multi-step tasks, reporting to each other and to you.
+            Route decisions and production changes for human review before
+            deployment, while keeping traceable approval records.
           </p>
         </div>
 
         <div class="product-card">
-          <div class="product-card-tag">Custom</div>
-          <div class="product-card-title">Custom Agents</div>
+          <div class="product-card-tag">Manufacturing</div>
+          <div class="product-card-title">MOM &amp; MES Integration</div>
           <p class="product-card-desc">
-            Bespoke agent development for unique workflows. We design, build,
-            and deploy agents tailored to your organization's specific needs.
+            Connect workflow orchestration to MOM and MES environments,
+            shop-floor systems, and existing enterprise controls.
           </p>
         </div>
 
@@ -524,33 +531,28 @@
   <!-- ── Team ─────────────────────────────────────────────── -->
   <section id="team">
     <div class="container">
-      <p class="section-label">Team</p>
-      <p class="team-intro">
-        Built by engineers and researchers who have shipped AI systems at scale
-        across enterprise, infrastructure, and applied research.
+      <p class="section-label">Founder</p>
+      <p class="founder-intro">
+        Ent Soft Bots is led by a software engineer with experience across
+        enterprise platforms, manufacturing workflow systems, and cloud architecture.
       </p>
-      <div class="team-grid">
-
-        <div class="team-member">
-          <div class="team-name">Mira Okafor</div>
-          <div class="team-title">Co-founder &amp; CEO</div>
+      <div class="founder-grid">
+        <div>
+          <div class="founder-name">Dragos Mincinoiu</div>
+          <div class="founder-title">Founder &amp; Lead Full-Stack Engineer / Architect</div>
+          <a class="founder-link" href="https://www.linkedin.com/search/results/all/?keywords=Dragos%20Mincinoiu" target="_blank" rel="noopener">Find on LinkedIn →</a>
         </div>
-
-        <div class="team-member">
-          <div class="team-name">Daniel Reyes</div>
-          <div class="team-title">Co-founder &amp; CTO</div>
+        <div class="founder-bio">
+          <p>
+            Dragos has worked across EPO, Savigent, and Gleason, building
+            enterprise and manufacturing software where reliability, traceability,
+            and operator review are essential.
+          </p>
+          <p>
+            His work focuses on low-code manufacturing workflows, AI-assisted
+            process generation, and .NET / Azure architectures for real operational teams.
+          </p>
         </div>
-
-        <div class="team-member">
-          <div class="team-name">Anika Svensson</div>
-          <div class="team-title">Head of Research</div>
-        </div>
-
-        <div class="team-member">
-          <div class="team-name">James Thorn</div>
-          <div class="team-title">Advisor, Enterprise</div>
-        </div>
-
       </div>
     </div>
   </section>
@@ -561,8 +563,8 @@
       <div class="footer-inner">
         <div class="footer-links">
           <a href="mailto:contact@entsoftbots.ai">contact@entsoftbots.ai</a>
-          <a href="#">Careers</a>
-          <a href="#">Press</a>
+          <a href="#team">Founder</a>
+          <a href="https://www.linkedin.com/search/results/all/?keywords=Dragos%20Mincinoiu" target="_blank" rel="noopener">LinkedIn</a>
         </div>
         <p class="footer-copy">Enterprise Software Robots &copy; 2026</p>
       </div>
